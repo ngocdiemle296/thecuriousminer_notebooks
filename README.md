@@ -1,2 +1,3 @@
-# thecuriousminer_notebooks
-Notebooks and data for The Curious Miner, a blog about process mining and my PhD life.
+# The Curious Miner - Notebooks
+
+Notebooks and data for the posts on [The Curious Miner](www.thecuriousminer.com)
