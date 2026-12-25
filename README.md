@@ -18,14 +18,14 @@ pip install -r requirements.txt
 
 Then open the notebook and run the cells from top to bottom.
 
-## Say hi
-
-If you try a notebook and find something surprising, I would love to hear about it. You can find me on [LinkedIn](https://www.linkedin.com/in/ngocdiemle).
-
-Stay curious :)
-
 ## License
 
 You're welcome to use anything here, also for other purposes. Please just give credit to Ngoc-Diem Le and link to [The Curious Miner](https://thecuriousminer.com).
 
 The code is shared under the [MIT License](LICENSE). The text, figures and data are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Say hi
+
+If you try a notebook and find something surprising, I would love to hear about it. You can find me on [LinkedIn](https://www.linkedin.com/in/ngocdiemle).
+
+Stay curious :)
